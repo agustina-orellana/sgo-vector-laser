@@ -5,7 +5,6 @@ function App() {
   return (
     <div>
     <Header />
-    <p>Diseño con MDF y acrilico bicapa </p>
     </div>
     
   )

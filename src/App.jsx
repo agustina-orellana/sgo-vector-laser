@@ -1,9 +1,10 @@
 import './App.css'
+import Header from './components/Header.jsx'
 
 function App() {
   return (
     <div>
-    <h1>SGO Vector Laser</h1>
+    <Header />
     <p>Diseño con MDF y acrilico bicapa </p>
     </div>
     
